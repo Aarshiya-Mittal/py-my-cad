@@ -1,6 +1,6 @@
-import cadquery as cq 
-print("CadQuery installed successfully!") 
-print("CadQuery version:", cq.version) 
-result = cq.Workplane("XY").box(20, 20, 10) 
+import cadquery as cq
+thickness = 0.5
+width = 2.0
+result = cq.Workplane("front").box(width, width, thickness).faces(">Z").hole(thickness)
 from cadquery import vis 
 vis.show(result)
