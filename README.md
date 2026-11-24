@@ -1,1 +1,1 @@
-# query_thy_CAD
+# py-my-cad
